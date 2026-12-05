@@ -62,3 +62,103 @@ document.querySelectorAll(".filter-btn").forEach(button => {
 
 // Show all projects initially
 renderProjects();
+
+
+// GitHub API - Load Repositories
+async function loadRepos() {
+    const container = document.getElementById("repoContainer");
+
+    container.innerHTML = "<p>Loading...</p>";
+
+    try {
+        const response = await fetch(
+            "https://api.github.com/users/Nayanitha7845/repos"
+        );
+
+        if (!response.ok) {
+            throw new Error("Unable to fetch repositories");
+        }
+
+        const repos = await response.json();
+
+        repos.sort((a, b) => {
+    return b.stargazers_count - a.stargazers_count;
+});
+        
+
+        container.innerHTML = "";
+
+        repos.slice(0, 10).forEach(repo => {
+            const card = document.createElement("div");
+            card.className = "card";
+
+            const name = document.createElement("h3");
+            name.textContent = repo.name;
+
+            const description = document.createElement("p");
+            description.textContent =
+                repo.description || "No description yet";
+
+            const language = document.createElement("p");
+            language.textContent =
+                "Language: " + (repo.language || "Not specified");
+
+            const stars = document.createElement("p");
+            stars.textContent =
+                "Stars: " + repo.stargazers_count;
+
+            const link = document.createElement("a");
+            link.textContent = "View Repository";
+            link.href = repo.html_url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+
+            card.appendChild(name);
+            card.appendChild(description);
+            card.appendChild(language);
+            card.appendChild(stars);
+            card.appendChild(link);
+
+            container.appendChild(card);
+        });
+
+        if (repos.length === 0) {
+            container.textContent = "No public repositories found.";
+        }
+
+    } catch (error) {
+        container.innerHTML =
+            "<p>Sorry! Unable to load repositories. Please try again later.</p>";
+    }
+}
+
+// Load GitHub repositories
+loadRepos();
+
+
+// Dark Mode Toggle
+const themeToggle = document.getElementById("themeToggle");
+
+// Apply saved theme when page loads
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark");
+    themeToggle.textContent = "☀️ Light Mode";
+}
+
+// Change theme when button is clicked
+themeToggle.addEventListener("click", function() {
+
+    document.body.classList.toggle("dark");
+
+    if (document.body.classList.contains("dark")) {
+        localStorage.setItem("theme", "dark");
+        themeToggle.textContent = "☀️ Light Mode";
+    } else {
+        localStorage.setItem("theme", "light");
+        themeToggle.textContent = "🌙 Dark Mode";
+    }
+
+});
+
