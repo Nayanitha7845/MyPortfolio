@@ -171,3 +171,28 @@ footer p {
         padding: 17px;
     }
 }
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better project card effect */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Better link appearance */
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: #007bff;
+}
+
