@@ -19,9 +19,10 @@
         <p>Computer Science Engineering Student</p>
         <p>Web Developer | Programmer | Quick Learner</p>
     </header>
+  <button id="menuToggle" class="menu-toggle">☰</button>
 
     <!-- Navigation -->
-    <nav>
+    <nav id="navMenu">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#education">Education</a>
@@ -67,10 +68,6 @@
         <p>
             I am a quick learner, hardworking student
             and a good team player.
-        </p>
-
-        <p>
-            I am Nayanitha S, a Computer Science Engineering student who loves learning new things and improving my skills. I enjoy coding, solving problems, and creating simple projects. I have knowledge of C, C++, Java, HTML, and CSS. I am a quick learner, a good team player, and always ready to learn new technologies. My goal is to grow as a software developer and build useful applications.
         </p>
     </section>
 
@@ -127,31 +124,13 @@
     <section id="projects">
         <h2>My Projects</h2>
 
-        <div class="card">
-            <h3>1. Personal Portfolio Website</h3>
-            <p>
-                A personal website created using
-                HTML and CSS to showcase my profile,
-                skills and projects.
-            </p>
-        </div>
+        <div class="filter-buttons">
+    <button class="filter-btn" data-filter="All">All</button>
+    <button class="filter-btn" data-filter="HTML/CSS">HTML/CSS</button>
+    <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+</div>
 
-        <div class="card">
-            <h3>2. Hospital Management System</h3>
-            <p>
-                A Java and MySQL based academic
-                project for managing patient details
-                and hospital records.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>3. Student Management System</h3>
-            <p>
-                A student information management
-                system for maintaining student records.
-            </p>
-        </div>
+<div id="projectContainer" class="project-container"></div>
     </section>
 
     <!-- Achievements -->
@@ -159,24 +138,10 @@
         <h2>My Achievements</h2>
 
         <div class="card">
-            <h3>Academic Achievement</h3>
-            <p>Completed Diploma with 9.6 CGPA.</p>
-        </div>
-
-        <div class="card">
-            <h3>Technical Learning</h3>
-            <p>
-                Continuously improving my programming
-                and technical skills.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Internship</h3>
-            <p>
-                Participating in a 4-week online
-                internship to gain practical experience.
-            </p>
+    <h3>My Achievements</h3>
+    <p>Completed Diploma with 9.6 CGPA.</p>
+    <p>Currently pursuing B.E. Computer Science Engineering.</p>
+    <p>Interested in learning new technologies.</p>
         </div>
     </section>
 
@@ -215,6 +180,6 @@
         <p>© 2026 Nayanitha S</p>
         <p>Thank You for Visiting My Portfolio!</p>
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
