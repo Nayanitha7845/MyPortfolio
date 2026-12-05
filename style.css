@@ -1,0 +1,173 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Header Section */
+
+header {
+    background: linear-gradient(135deg, #101c3a, #2455a4);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+    margin: 5px;
+}
+
+/* Navigation Bar */
+
+nav {
+    background-color: #14213d;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #66ccff;
+}
+
+/* All Sections */
+
+section {
+    background-color: white;
+    margin: 30px auto;
+    padding: 35px;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Section Headings */
+
+section h2 {
+    color: #2455a4;
+    font-size: 27px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #2455a4;
+    padding-bottom: 10px;
+}
+
+/* Paragraph */
+
+section p {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* Cards */
+
+.card {
+    background-color: #eef4ff;
+    padding: 22px;
+    margin: 18px 0;
+    border-radius: 10px;
+    border-left: 5px solid #2455a4;
+    transition: 0.3s;
+}
+
+.card h3 {
+    color: #173d7a;
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+/* Links */
+
+a {
+    color: #2455a4;
+}
+
+section a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover {
+    color: #e67e22;
+    text-decoration: underline;
+}
+
+/* Footer */
+
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    section {
+        width: 94%;
+        padding: 22px;
+        margin: 20px auto;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 17px;
+    }
+}
