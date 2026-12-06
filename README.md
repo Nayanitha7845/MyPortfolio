@@ -76,6 +76,9 @@ Technologies Used
 - GitHub REST API
 - Fetch API
 - localStorage
+## Portfolio Screenshot
+
+![My Portfolio Website](Screenshot_2026-12-06-09-23-24-38_40deb401b9ffe8e1df2f1cc5ba480b12.jpg)
 
 Week 4 – Contact Form, Accessibility & Deployment
 
