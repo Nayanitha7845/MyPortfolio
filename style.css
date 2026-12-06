@@ -306,3 +306,138 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+/* Contact Form Styling */
+#contact {
+    padding: 30px;
+    text-align: center;
+}
+
+#contactForm {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    background: var(--card-color, #f5f5f5);
+    border-radius: 12px;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 3px solid #2456a6;
+    outline-offset: 2px;
+}
+
+.form-group small {
+    display: block;
+    color: #d00000;
+    margin-top: 5px;
+}
+
+#contactForm button {
+    background: #2456a6;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#contactForm button:hover {
+    background: #163d7a;
+}
+
+#contactForm button:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+
+#formStatus {
+    color: #16803c;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Dark Mode Contact Form */
+body.dark #contactForm {
+    background: var(--card-color);
+}
+
+body.dark .form-group input,
+body.dark .form-group textarea {
+    background: #333;
+    color: white;
+    border-color: #aaa;
+}
+
+@media (max-width: 600px) {
+    #contact {
+        padding: 15px;
+    }
+
+    #contactForm {
+        padding: 18px;
+    }
+}
+
+/* Keyboard Accessibility */
+
+/* Visible focus for all interactive elements */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #ff9800;
+    outline-offset: 3px;
+}
+
+/* Smooth keyboard navigation */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Skip to main content */
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 10px;
+    background: #000;
+    color: #fff;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #2456a6;
+}
