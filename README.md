@@ -76,3 +76,40 @@ Technologies Used
 - GitHub REST API
 - Fetch API
 - localStorage
+
+Week 4 – Contact Form, Accessibility & Deployment
+
+Features Added
+
+- Created a contact form with Name, Email and Message fields.
+- Added JavaScript form validation.
+- Displayed error messages for invalid inputs.
+- Added a success message for valid form submissions.
+- Added accessible labels for form fields.
+- Improved keyboard focus visibility.
+- Added SEO title and meta description.
+- Added profile image with alternative text.
+- Improved mobile responsiveness and dark mode styling.
+
+Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
+
+What I Learned
+
+- Client-side form validation
+- Basic web accessibility
+- Keyboard navigation
+- SEO improvements
+- Website deployment
+
+Live Website
+
+https://nayanitha7845.github.io/MyPortfolio/
+
+GitHub Repository
+
+https://github.com/Nayanitha7845/MyPortfolio
